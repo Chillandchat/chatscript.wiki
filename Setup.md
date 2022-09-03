@@ -20,3 +20,5 @@ import ChillAndChatBotInstance from "@chillandchat/cli";
 const bot = new ChillAndChatBotInstance();
 
 ```
+
+Now you are ready to code your bot!!

@@ -1,4 +1,5 @@
 ## Contents 
+- [Home](https://github.com/Chillandchat/cli/wiki)
 - [Setup](https://github.com/Chillandchat/cli/wiki/Setup)
 - [Login method](https://github.com/Chillandchat/cli/wiki/Login-method)
 - [Room exists method](https://github.com/Chillandchat/cli/wiki/Room-exists-method)

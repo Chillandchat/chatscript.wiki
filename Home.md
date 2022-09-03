@@ -1,0 +1,15 @@
+<p align="center"><img src="https://github.com/Chillandchat/api/blob/master/logo.svg/" width="200"/></p>
+
+## Introduction 
+Welcome to the Chill&chat CLI documentation, this documentation will have information about the different functions in the CLI. Examples will be provided on every documentation page in Javascript. You may use the content below to navigate the documentation. After every major release the documentation will be updated to the latest version.
+
+### Contents 
+
+### Required knowledge
+To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 
+
+### Using the documentation 
+This documentation can be used to get all the API information to be used in your programs. Every method will have an example in Javascript. You are welcome to Copy/paste it into your own code!
+
+### Contribution
+Chill&chat is open and free software, we would love for you to contribute to the Chill&chat API or the documentation, to contribute please submit a pull request or an issue.

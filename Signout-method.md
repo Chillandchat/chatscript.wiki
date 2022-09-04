@@ -4,7 +4,7 @@ Easy as heck!
 
 ### Example
 ```js
-import ChillAndChatBotInstance from "@chillandchat/cli";
+import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 

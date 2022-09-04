@@ -3,7 +3,7 @@ This is the create room method, as the name suggests this method will create a r
 
 ### Example
 ```js
-import ChillAndChatBotInstance from "@chillandchat/cli";
+import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 bot.login("<USERNAME>", "<PASSWORD>").then(() => {

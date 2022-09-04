@@ -3,7 +3,7 @@ This is the room exists method this method will check if the room exists, hence 
 
 ### Example
 ```js
-import ChillAndChatBotInstance from "@chillandchat/cli";
+import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 

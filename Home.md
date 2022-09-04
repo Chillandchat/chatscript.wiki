@@ -8,6 +8,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Login method](https://github.com/Chillandchat/cli/wiki/Login-method)
 - [Room exists method](https://github.com/Chillandchat/cli/wiki/Room-exists-method)
 - [Sign-out method](https://github.com/Chillandchat/cli/wiki/Signout-method)
+- [Create room method](https://github.com/Chillandchat/cli/wiki/Create-room-method)
 
 ### Required knowledge
 To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 

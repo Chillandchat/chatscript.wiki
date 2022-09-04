@@ -3,7 +3,7 @@ This is the login method, this method will authenticate the bot in the code. Thi
 
 ### Example
 ```js
-import ChillAndChatBotInstance from "@chillandchat/cli";
+import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 

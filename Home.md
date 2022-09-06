@@ -1,9 +1,11 @@
 <p align="center"><img src="https://github.com/Chillandchat/api/blob/master/logo.svg/" width="200"/></p>
 
-## Introduction 
+## Introduction
+
 Welcome to the Chill&chat CLI documentation, this documentation will have information about the different functions in the CLI. Examples will be provided on every documentation page in Javascript. You may use the content below to navigate the documentation. After every major release the documentation will be updated to the latest version.
 
-### Contents 
+### Contents
+
 - [Setup](https://github.com/Chillandchat/cli/wiki/Setup)
 - [Login method](https://github.com/Chillandchat/cli/wiki/Login-method)
 - [Room exists method](https://github.com/Chillandchat/cli/wiki/Room-exists-method)
@@ -16,10 +18,13 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)
 
 ### Required knowledge
-To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 
 
-### Using the documentation 
+To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming.
+
+### Using the documentation
+
 This documentation can be used to get all the CLI information to be used in your programs. Every method will have an example in Javascript. You are welcome to Copy/paste it into your own code!
 
 ### Contribution
+
 Chill&chat is open and free software, we would love for you to contribute to the Chill&chat CLI or the documentation, to contribute please submit a pull request or an issue.

@@ -3,14 +3,18 @@ This is the sign-out method, as the name suggests this method will sign the bot 
 Easy as heck!
 
 ### Example
+
 ```js
 import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 
-bot.login("<USERNAME>", "<PASSWORD>").then(() => {
-     bot.signOut();
-}).catch((err) => {
-     // On error
-});
+bot
+  .login("<USERNAME>", "<PASSWORD>")
+  .then(() => {
+    bot.signOut();
+  })
+  .catch((err) => {
+    // On error
+  });
 ```

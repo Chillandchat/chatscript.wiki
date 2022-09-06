@@ -11,6 +11,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Create room method](https://github.com/Chillandchat/cli/wiki/Create-room-method)
 - [Delete message method](https://github.com/Chillandchat/cli/wiki/Delete-message-method)
 - [Follow user method](https://github.com/Chillandchat/cli/wiki/Follow-user-method)
+- [Get messages method](https://github.com/Chillandchat/cli/wiki/Get-message-method)
 
 ### Required knowledge
 To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 

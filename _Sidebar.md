@@ -7,3 +7,4 @@
 - [Create room method](https://github.com/Chillandchat/cli/wiki/Create-room-method)
 - [Delete message method](https://github.com/Chillandchat/cli/wiki/Delete-message-method)
 - [Follow user method](https://github.com/Chillandchat/cli/wiki/Follow-user-method)
+- [Get messages method](https://github.com/Chillandchat/cli/wiki/Get-message-method)

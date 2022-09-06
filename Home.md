@@ -13,6 +13,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Follow user method](https://github.com/Chillandchat/cli/wiki/Follow-user-method)
 - [Get messages method](https://github.com/Chillandchat/cli/wiki/Get-message-method)
 - [Get room method](https://github.com/Chillandchat/cli/wiki/Get-rooms-method)
+- [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)
 
 ### Required knowledge
 To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 

@@ -19,7 +19,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 
 
 ### Using the documentation 
-This documentation can be used to get all the API information to be used in your programs. Every method will have an example in Javascript. You are welcome to Copy/paste it into your own code!
+This documentation can be used to get all the CLI information to be used in your programs. Every method will have an example in Javascript. You are welcome to Copy/paste it into your own code!
 
 ### Contribution
-Chill&chat is open and free software, we would love for you to contribute to the Chill&chat API or the documentation, to contribute please submit a pull request or an issue.
+Chill&chat is open and free software, we would love for you to contribute to the Chill&chat CLI or the documentation, to contribute please submit a pull request or an issue.

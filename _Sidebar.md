@@ -9,3 +9,4 @@
 - [Follow user method](https://github.com/Chillandchat/cli/wiki/Follow-user-method)
 - [Get messages method](https://github.com/Chillandchat/cli/wiki/Get-message-method)
 - [Get room method](https://github.com/Chillandchat/cli/wiki/Get-rooms-method)
+- [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)

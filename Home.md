@@ -16,6 +16,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Get messages method](https://github.com/Chillandchat/cli/wiki/Get-message-method)
 - [Get room method](https://github.com/Chillandchat/cli/wiki/Get-rooms-method)
 - [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)
+- [Join room method](https://github.com/Chillandchat/cli/wiki/Join-room-method)
 
 ### Required knowledge
 

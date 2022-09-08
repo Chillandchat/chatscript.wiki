@@ -10,13 +10,13 @@ import ChillAndChatBotInstance from "./path-to-build/index.js";
 const bot = new ChillAndChatBotInstance();
 
 bot.login("<USERNAME>", "<PASSWORD>").then(() => {
-     bot.roomExists("<ROOM>").then((exists) => {
-          if (exists) // On room exists.
-          else // On room does not exist.
-     }).catch((err) => {
-          // On error
-     });
+  bot.roomExists("<ROOM>").then((exists) => {
+    if (exists) // On room exists.
+    else // On room does not exist.
+  }).catch((err) => {
+    // On error
+  });
 }).catch((err) => {
-     // On error
+  // On error
 });
 ```

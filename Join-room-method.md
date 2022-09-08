@@ -10,7 +10,11 @@ const bot = new ChillAndChatBotInstance();
 bot
   .login("<USERNAME>", "<PASSWORD>")
   .then(() => {
-    bot.joinRoom("<ROOM_ID>", "<ROOM_PASSWORD>");
+    bot.joinRoom("<ROOM_ID>", "<ROOM_PASSWORD>").then(() => {
+     // On success
+}).catch((err) => {
+     // On error
+});
   })
   .catch((err) => {
     // On error

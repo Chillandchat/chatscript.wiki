@@ -9,14 +9,15 @@ import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 bot
-    .login("<USERNAME>", "<PASSWORD>")
-    .then(() => {
-            bot.getMessage("<ROOM>").then(() => {
-                // On success
-            }).catch((err) => {
-                // On error
-            });
-            .catch((err) => {
-                // On error
-            });
+  .login("<USERNAME>", "<PASSWORD>")
+  .then(() => {
+    bot.getMessage("<ROOM>").then(() => {
+        // On success
+      }).catch((err) => {
+        // On error
+      })
+      .catch((err) => {
+        // On error
+      });
+  })
 ```

@@ -23,6 +23,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Unfollow user method](https://github.com/Chillandchat/cli/wiki/Unfollow-user-method)
 - [Update description method](https://github.com/Chillandchat/cli/wiki/Update-description-method)
 - [On message method/listener](https://github.com/Chillandchat/cli/wiki/On-message-method-event-listener)
+- [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)
 
 ### Required knowledge
 

@@ -12,12 +12,11 @@ bot
   .login("<USERNAME>", "<PASSWORD>")
   .then(() => {
     bot.getMessage("<ROOM>").then(() => {
-        // On success
-      }).catch((err) => {
-        // On error
-      })
-      .catch((err) => {
-        // On error
-      });
-  })
+      // On success
+    }).catch((err) => {
+      // On error
+    })
+  }).catch((err) => {
+    // On error
+  });
 ```

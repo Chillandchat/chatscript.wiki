@@ -1,6 +1,6 @@
 ### Description
 
-This is the get user method, this method will fetch the user info from the server. This method will take a 'user' for the user to search the user info for. Please note that this method may only be called after logging in with the [login method](https://github.com/Chillandchat/cli/wiki/Login-method)
+This is the get user method, this method will fetch the user info from the server. This method will take a 'user' for the user to search the user info for. Please note that this method may only be called after logging in with the [login method](https://github.com/Chillandchat/cli/wiki/Login-method).
 
 ### Example
 

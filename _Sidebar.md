@@ -13,3 +13,4 @@
 - [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)
 - [Join room method](https://github.com/Chillandchat/cli/wiki/Join-room-method)
 - [Remove room method](https://github.com/Chillandchat/cli/wiki/Remove-room-method)
+- [Report room method](https://github.com/Chillandchat/cli/wiki/Report-room-method)

@@ -14,7 +14,7 @@ bot
   .then(() => {
     bot
       .getUser("<USERNAME>")
-      .then(() => {
+      .then((userInfo) => {
         // On success
       })
       .catch((err) => {

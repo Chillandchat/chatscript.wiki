@@ -11,7 +11,7 @@ const bot = new ChillAndChatBotInstance();
 bot
   .login("<USERNAME>", "<PASSWORD>")
   .then(() => {
-    bot.getRooms().then(() => {
+    bot.getRooms().then((roomList) => {
       // On success
     }).catch((err) => {
       // On error

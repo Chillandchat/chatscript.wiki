@@ -1,5 +1,5 @@
 ### Description
-This is the remove room method, as the name suggests this method will remove a room from the bot account. This method will take a 'room' argument for the room to remove from the bot.
+This is the remove room method, as the name suggests this method will remove a room from the bot account. This method will take a 'room' argument for the room to remove from the bot. Beware that once you remove a room you will not be able to send messages in that room. Unless you join again.
 
 ### Example
 ```js

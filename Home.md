@@ -22,6 +22,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Send message method](https://github.com/Chillandchat/cli/wiki/Send-message-method)
 - [Unfollow user method](https://github.com/Chillandchat/cli/wiki/Unfollow-user-method)
 - [Update description method](https://github.com/Chillandchat/cli/wiki/Update-description-method)
+- [On message method/listener](https://github.com/Chillandchat/cli/wiki/On-message-method-event-listener)
 
 ### Required knowledge
 

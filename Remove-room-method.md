@@ -7,7 +7,7 @@ import ChillAndChatBotInstance from "./path-to-build/index.js";
 
 const bot = new ChillAndChatBotInstance();
 bot
-  .login("<USERNAME>", "<PASSWORD>")
+  .login("<USERNAME>", "<PASSWORD>", "<KEY>")
   .then(() => {
     bot.removeRoom("<ROOM>").then(() => {
       // On success

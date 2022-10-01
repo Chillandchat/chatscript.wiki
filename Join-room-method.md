@@ -8,7 +8,7 @@ import ChillAndChatBotInstance from "./path-to-build/index.js";
 const bot = new ChillAndChatBotInstance();
 
 bot
-  .login("<USERNAME>", "<PASSWORD>")
+  .login("<USERNAME>", "<PASSWORD>", "<KEY>")
   .then(() => {
     bot.joinRoom("<ROOM_ID>", "<ROOM_PASSWORD>").then(() => {
       // On success

@@ -13,6 +13,7 @@
 - [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)
 - [Join room method](https://github.com/Chillandchat/cli/wiki/Join-room-method)
 - [Remove room method](https://github.com/Chillandchat/cli/wiki/Remove-room-method)
+- [Get public room method](https://github.com/Chillandchat/cli/wiki/Get-public-room-method)
 - [Report room method](https://github.com/Chillandchat/cli/wiki/Report-room-method)
 - [Send message method](https://github.com/Chillandchat/cli/wiki/Send-message-method)
 - [Unfollow user method](https://github.com/Chillandchat/cli/wiki/Unfollow-user-method)

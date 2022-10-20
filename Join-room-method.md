@@ -1,5 +1,5 @@
 ### Description
-This is the join room method, this method will make the bot join the selected room provided in the arguments. This method takes a 'roomId' argument for the id of the room to join and a 'roomPassword' argument for the unencrypted password of the room.
+This is the join room method, this method will make the bot join the selected room provided in the arguments. This method takes a 'roomId' argument for the id of the room to join and a 'roomPassword' argument for the unencrypted password of the room(can also take null in public rooms).
 
 ### Example
 ```js

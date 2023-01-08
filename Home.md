@@ -7,23 +7,23 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 ### Contents
 
 - [Setup](https://github.com/Chillandchat/cli/wiki/Setup)
-- [Login method](https://github.com/Chillandchat/cli/wiki/Login-method)
-- [Room exists method](https://github.com/Chillandchat/cli/wiki/Room-exists-method)
-- [Sign-out method](https://github.com/Chillandchat/cli/wiki/Signout-method)
-- [Create room method](https://github.com/Chillandchat/cli/wiki/Create-room-method)
-- [Delete message method](https://github.com/Chillandchat/cli/wiki/Delete-message-method)
-- [Follow user method](https://github.com/Chillandchat/cli/wiki/Follow-user-method)
-- [Get messages method](https://github.com/Chillandchat/cli/wiki/Get-message-method)
-- [Get room method](https://github.com/Chillandchat/cli/wiki/Get-rooms-method)
-- [Get user method](https://github.com/Chillandchat/cli/wiki/Get-user-method)
-- [Join room method](https://github.com/Chillandchat/cli/wiki/Join-room-method)
-- [Remove room method](https://github.com/Chillandchat/cli/wiki/Remove-room-method)
-- [Get public room method](https://github.com/Chillandchat/cli/wiki/Get-public-room-method)
-- [Report room method](https://github.com/Chillandchat/cli/wiki/Report-room-method)
-- [Send message method](https://github.com/Chillandchat/cli/wiki/Send-message-method)
-- [Unfollow user method](https://github.com/Chillandchat/cli/wiki/Unfollow-user-method)
-- [Update description method](https://github.com/Chillandchat/cli/wiki/Update-description-method)
-- [On message method/listener](https://github.com/Chillandchat/cli/wiki/On-message-method-event-listener)
+- [Login command](https://github.com/Chillandchat/cli/wiki/Login-command)
+- [Room exists command](https://github.com/Chillandchat/cli/wiki/Room-exists-command)
+- [Sign-out command](https://github.com/Chillandchat/cli/wiki/Signout-command)
+- [Create room command](https://github.com/Chillandchat/cli/wiki/Create-room-command)
+- [Delete message command](https://github.com/Chillandchat/cli/wiki/Delete-message-command)
+- [Follow user command](https://github.com/Chillandchat/cli/wiki/Follow-user-command)
+- [Get messages command](https://github.com/Chillandchat/cli/wiki/Get-message-command)
+- [Get room command](https://github.com/Chillandchat/cli/wiki/Get-rooms-command)
+- [Get user command](https://github.com/Chillandchat/cli/wiki/Get-user-command)
+- [Join room command](https://github.com/Chillandchat/cli/wiki/Join-room-command)
+- [Remove room command](https://github.com/Chillandchat/cli/wiki/Remove-room-command)
+- [Get public room command](https://github.com/Chillandchat/cli/wiki/Get-public-room-command)
+- [Report room command](https://github.com/Chillandchat/cli/wiki/Report-room-command)
+- [Send message command](https://github.com/Chillandchat/cli/wiki/Send-message-command)
+- [Unfollow user command](https://github.com/Chillandchat/cli/wiki/Unfollow-user-command)
+- [Update description command](https://github.com/Chillandchat/cli/wiki/Update-description-command)
+- [On message command/listener](https://github.com/Chillandchat/cli/wiki/On-message-command-event-listener)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)
 
 ### Required knowledge
@@ -32,7 +32,7 @@ To read this documentation comfortably, we expect you to know how to read Englis
 
 ### Using the documentation
 
-This documentation can be used to get all the CLI information to be used in your programs. Every method will have an example in Javascript. You are welcome to Copy/paste it into your own code!
+This documentation can be used to get all the CLI information to be used in your programs. Every command will have an example in Javascript. You are welcome to Copy/paste it into your own code!
 
 ### Contribution
 

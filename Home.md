@@ -7,23 +7,6 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 ### Contents
 
 - [Setup](https://github.com/Chillandchat/cli/wiki/Setup)
-- [Login command](https://github.com/Chillandchat/cli/wiki/Login-command)
-- [Room exists command](https://github.com/Chillandchat/cli/wiki/Room-exists-command)
-- [Sign-out command](https://github.com/Chillandchat/cli/wiki/Signout-command)
-- [Create room command](https://github.com/Chillandchat/cli/wiki/Create-room-command)
-- [Delete message command](https://github.com/Chillandchat/cli/wiki/Delete-message-command)
-- [Follow user command](https://github.com/Chillandchat/cli/wiki/Follow-user-command)
-- [Get messages command](https://github.com/Chillandchat/cli/wiki/Get-message-command)
-- [Get room command](https://github.com/Chillandchat/cli/wiki/Get-rooms-command)
-- [Get user command](https://github.com/Chillandchat/cli/wiki/Get-user-command)
-- [Join room command](https://github.com/Chillandchat/cli/wiki/Join-room-command)
-- [Remove room command](https://github.com/Chillandchat/cli/wiki/Remove-room-command)
-- [Get public room command](https://github.com/Chillandchat/cli/wiki/Get-public-room-command)
-- [Report room command](https://github.com/Chillandchat/cli/wiki/Report-room-command)
-- [Send message command](https://github.com/Chillandchat/cli/wiki/Send-message-command)
-- [Unfollow user command](https://github.com/Chillandchat/cli/wiki/Unfollow-user-command)
-- [Update description command](https://github.com/Chillandchat/cli/wiki/Update-description-command)
-- [On message command/listener](https://github.com/Chillandchat/cli/wiki/On-message-command-event-listener)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)
 
 ### Required knowledge

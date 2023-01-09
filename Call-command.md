@@ -4,4 +4,4 @@ This is the call command, this command will call the function in argument 1 with
 ### Example
 ```
 call $FUNC_FUNCTION "<PARAMETER>" "<PARAMETER>"；
-···
+```

@@ -5,4 +5,5 @@
 - [Print command](https://github.com/Chillandchat/cli/wiki/Print-command)
 - [Variables and set command](https://github.com/Chillandchat/cli/wiki/Variables-and-set-command)
 - [Append command](https://github.com/Chillandchat/cli/wiki/Append-command)
+- [Array command](https://github.com/Chillandchat/cli/wiki/Array-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

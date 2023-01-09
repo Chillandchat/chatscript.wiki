@@ -18,4 +18,5 @@
 - [Fetch command](https://github.com/Chillandchat/cli/wiki/Fetch-command)
 - [Functions and the function command](https://github.com/Chillandchat/cli/wiki/Functions-and-function-command)
 - [Get command](https://github.com/Chillandchat/cli/wiki/Get-command)
+- [If statements](https://github.com/Chillandchat/cli/wiki/If-statements)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

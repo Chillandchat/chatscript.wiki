@@ -10,4 +10,5 @@
 - [Clear command](https://github.com/Chillandchat/cli/wiki/Clear-command)
 - [Compare command](https://github.com/Chillandchat/cli/wiki/Compare-command)
 - [Concat command](https://github.com/Chillandchat/cli/wiki/Concat-command)
+- [Create command](https://github.com/Chillandchat/cli/wiki/Create-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

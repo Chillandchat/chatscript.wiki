@@ -6,3 +6,5 @@ This is the length command, this command will return the number of characters in
 $ARR_VARIABLE = (array "<VALUE>" "<VALUE>");
 $VARIABLE_LENGTH = (length $ARR_VARIABLE);
 ```
+
+**Note** You can use the simplified syntax for a better experience. (As shown above)

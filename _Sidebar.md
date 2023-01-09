@@ -16,4 +16,5 @@
 - [Exit command](https://github.com/Chillandchat/cli/wiki/Exit-command)
 - [Export command](https://github.com/Chillandchat/cli/wiki/Export-command)
 - [Fetch command](https://github.com/Chillandchat/cli/wiki/Fetch-command)
+- [Functions and the function command](https://github.com/Chillandchat/cli/wiki/Functions-and-function-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

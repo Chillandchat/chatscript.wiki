@@ -20,4 +20,5 @@
 - [Get command](https://github.com/Chillandchat/cli/wiki/Get-command)
 - [If statements](https://github.com/Chillandchat/cli/wiki/If-statements)
 - [Import command](https://github.com/Chillandchat/cli/wiki/Import-command)
+- [Length command](https://github.com/Chillandchat/cli/wiki/Length-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

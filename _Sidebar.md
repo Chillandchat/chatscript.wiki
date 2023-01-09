@@ -12,4 +12,5 @@
 - [Concat command](https://github.com/Chillandchat/cli/wiki/Concat-command)
 - [Create command](https://github.com/Chillandchat/cli/wiki/Create-command)
 - [Delay command](https://github.com/Chillandchat/cli/wiki/Delay-command)
+- [Delete command](https://github.com/Chillandchat/cli/wiki/Delete-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

@@ -14,4 +14,5 @@
 - [Delay command](https://github.com/Chillandchat/cli/wiki/Delay-command)
 - [Delete command](https://github.com/Chillandchat/cli/wiki/Delete-command)
 - [Exit command](https://github.com/Chillandchat/cli/wiki/Exit-command)
+- [Export command](https://github.com/Chillandchat/cli/wiki/Export-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

@@ -7,4 +7,5 @@
 - [Append command](https://github.com/Chillandchat/cli/wiki/Append-command)
 - [Array command](https://github.com/Chillandchat/cli/wiki/Array-command)
 - [Call command](https://github.com/Chillandchat/cli/wiki/Call-command)
+- [Clear command](https://github.com/Chillandchat/cli/wiki/Clear-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

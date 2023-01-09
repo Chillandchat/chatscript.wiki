@@ -5,8 +5,3 @@ Welcome to the most basic command of all, the one that we all use when we progra
 ```
 print "<TEXT>" "<TEXT>";
 ```
-
-Output:
-```
-<TEXT> <TEXT>
-```

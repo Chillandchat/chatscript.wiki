@@ -6,7 +6,7 @@ This is the append command this command will append the string in argument 1 to 
 append "<CONTENT>" "./<FILE>.txt";
 ```
 
-Once this command has been executed, there will be "<CONTENT>" in the file you selected.
+Once this command has been executed, the content you have specified will be written into the file
 
 ### Notice
 Please note that this command is accessing your file system so the OS may ask for your permission(MacOS especially). Please grant permission to the executable to have access to your files, or else this command will fail.

@@ -23,4 +23,5 @@
 - [Length command](https://github.com/Chillandchat/cli/wiki/Length-command)
 - [Load string command](https://github.com/Chillandchat/cli/wiki/load-string-command)
 - [Object command](https://github.com/Chillandchat/cli/wiki/Chill&chat-CLI-objects-and-object-command)
+- [POST command](https://github.com/Chillandchat/cli/wiki/POST-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

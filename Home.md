@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to the Chill&chat CLI documentation, this documentation will have information about the different functions in the CLI. Examples will be provided on every documentation page in Javascript. You may use the content below to navigate the documentation. After every major release the documentation will be updated to the latest version.
+Welcome to the Chill&chat CLI documentation, this documentation will have information about the different functions in the CLI. Examples will be provided on every documentation page for your convenience. You may use the content below to navigate the documentation. After every major release the documentation will be updated to the latest version.
 
 ### Contents
 

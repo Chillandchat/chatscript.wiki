@@ -25,4 +25,5 @@
 - [Object command](https://github.com/Chillandchat/cli/wiki/Chill&chat-CLI-objects-and-object-command)
 - [POST command](https://github.com/Chillandchat/cli/wiki/POST-command)
 - [Prompt command](https://github.com/Chillandchat/cli/wiki/Prompt-command)
+- [Read command](https://github.com/Chillandchat/cli/wiki/Read-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

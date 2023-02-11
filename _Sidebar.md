@@ -26,4 +26,5 @@
 - [POST command](https://github.com/Chillandchat/cli/wiki/POST-command)
 - [Prompt command](https://github.com/Chillandchat/cli/wiki/Prompt-command)
 - [Read command](https://github.com/Chillandchat/cli/wiki/Read-command)
+- [Repeat command](https://github.com/Chillandchat/cli/wiki/Repeat-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

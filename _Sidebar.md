@@ -29,6 +29,7 @@
 - [Repeat command](https://github.com/Chillandchat/cli/wiki/Repeat-command)
 - [Write command](https://github.com/Chillandchat/cli/wiki/Write-command)
 
+
 - [Calculate command](https://github.com/Chillandchat/cli/wiki/Calculate-command)
 - [Sin cos and tan commands](https://github.com/Chillandchat/cli/wiki/Sin-cos-and-tan-commands)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

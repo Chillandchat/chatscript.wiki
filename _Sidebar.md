@@ -30,4 +30,5 @@
 - [Write command](https://github.com/Chillandchat/cli/wiki/Write-command)
 - [Calculate command](https://github.com/Chillandchat/cli/wiki/Calculate-command)
 - [Sin cos and tan commands](https://github.com/Chillandchat/cli/wiki/Sin-cos-and-tan-commands)
+- [PI command](https://github.com/Chillandchat/cli/wiki/Pi-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

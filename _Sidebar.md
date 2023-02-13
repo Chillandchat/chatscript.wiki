@@ -33,5 +33,6 @@
 - [PI command](https://github.com/Chillandchat/cli/wiki/Pi-command)
 - [Rand command](https://github.com/Chillandchat/cli/wiki/Rand-command)
 - [Round command](https://github.com/Chillandchat/cli/wiki/Round-command)
-- [Sqrt command](https://github.com/Chillandchat/cli/wiki/Sqrt-command)
+- [Sqrt command](https://github.com/Chillandchat/cli/wiki/Sqrt-command]
+- [Delete message command](https://github.com/Chillandchat/cli/wiki/Delete-message-conmand)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

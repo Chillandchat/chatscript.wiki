@@ -36,4 +36,5 @@
 - [Sqrt command](https://github.com/Chillandchat/cli/wiki/Sqrt-command)
 - [Delete message command](https://github.com/Chillandchat/cli/wiki/Delete-message-conmand)
 - [Get messages command](https://github.com/Chillandchat/cli/wiki/Get-messages-command)
+- [Follow user command](https://github.com/Chillandchat/cli/wiki/Follow-user-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

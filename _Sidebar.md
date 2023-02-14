@@ -35,4 +35,5 @@
 - [Round command](https://github.com/Chillandchat/cli/wiki/Round-command)
 - [Sqrt command](https://github.com/Chillandchat/cli/wiki/Sqrt-command)
 - [Delete message command](https://github.com/Chillandchat/cli/wiki/Delete-message-conmand)
+- [Get messages command](https://github.com/Chillandchat/cli/wiki/Get-messages-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

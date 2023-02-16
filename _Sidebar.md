@@ -38,4 +38,5 @@
 - [Get messages command](https://github.com/Chillandchat/cli/wiki/Get-messages-command)
 - [Follow user command](https://github.com/Chillandchat/cli/wiki/Follow-user-command)
 - [Get public rooms command](https://github.com/Chillandchat/cli/wiki/Get-public-rooms-command)
+- [Get rooms command](https://github.com/Chillandchat/cli/wiki/Get-rooms-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

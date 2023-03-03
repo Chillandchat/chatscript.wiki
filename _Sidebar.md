@@ -40,4 +40,5 @@
 - [Get public rooms command](https://github.com/Chillandchat/cli/wiki/Get-public-rooms-command)
 - [Get rooms command](https://github.com/Chillandchat/cli/wiki/Get-rooms-command)
 - [Join room command](https://github.com/Chillandchat/cli/wiki/Join-room-command)
+- [Login command](https://github.com/Chillandchat/cli/wiki/Login-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

@@ -6,4 +6,5 @@ Please note that you **Cannot** re-join the removed room unless a user goes to t
 
 ### Example
 ```
+remove "<ROOM_ID>"
 ```

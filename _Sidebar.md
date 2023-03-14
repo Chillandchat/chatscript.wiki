@@ -42,4 +42,5 @@
 - [Join room command](https://github.com/Chillandchat/cli/wiki/Join-room-command)
 - [Login command](https://github.com/Chillandchat/cli/wiki/Login-command)
 - [On message command](https://github.com/Chillandchat/cli/wiki/On-message-command)
+- [Remove room command](https://github.com/Chillandchat/cli/wiki/Remove-room)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

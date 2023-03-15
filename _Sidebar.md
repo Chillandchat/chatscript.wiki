@@ -45,4 +45,5 @@
 - [Remove room command](https://github.com/Chillandchat/cli/wiki/Remove-room)
 - [Room exists command](https://github.com/Chillandchat/cli/wiki/Room-exists-command)
 - [Send message command](https://github.com/Chillandchat/cli/wiki/Send-message-command)
+- [Signout command](https://github.com/Chillandchat/cli/wiki/Signout-command)
 - [Final words&thoughts](https://github.com/Chillandchat/cli/wiki/Final-words&thoughts)

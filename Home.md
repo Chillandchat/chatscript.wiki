@@ -19,6 +19,7 @@ Welcome to the Chill&chat CLI documentation, this documentation will have inform
 - [Create command](https://github.com/Chillandchat/cli/wiki/Create-command)
 - [Delay command](https://github.com/Chillandchat/cli/wiki/Delay-command)
 - [Delete command](https://github.com/Chillandchat/cli/wiki/Delete-command)
+- [Enable command](https://github.com/Chillandchat/cli/wiki/Enable-command)
 - [Exit command](https://github.com/Chillandchat/cli/wiki/Exit-command)
 - [Export command](https://github.com/Chillandchat/cli/wiki/Export-command)
 - [Fetch command](https://github.com/Chillandchat/cli/wiki/Fetch-command)

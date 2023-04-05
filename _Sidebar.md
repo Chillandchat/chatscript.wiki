@@ -26,6 +26,7 @@
 - [POST command](https://github.com/Chillandchat/cli/wiki/POST-command)
 - [Prompt command](https://github.com/Chillandchat/cli/wiki/Prompt-command)
 - [Read command](https://github.com/Chillandchat/cli/wiki/Read-command)
+- [Remove command](https://github.com/Chillandchat/cli/wiki/Remove-command)
 - [Repeat command](https://github.com/Chillandchat/cli/wiki/Repeat-command)
 - [Write command](https://github.com/Chillandchat/cli/wiki/Write-command)
 - [Calculate command](https://github.com/Chillandchat/cli/wiki/Calculate-command)

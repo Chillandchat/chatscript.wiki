@@ -1,10 +1,10 @@
 ### Description
-This is the delete command, the delete command will delete the variables in the argument list and its value from the stack. Very straightforward!
+This is the delete command, this command will as the name suggests, deletes a file or folder from the file system. This command will require only one parameter for the path to delete.
 
-### Note 
-After deleting the variable, the variable will no longer be present in the call stack, This means you may not use or reference the variable, it will simply turn out as ```undefined```.
+### Note
+Please note that ```sudo``` permission may be required for running this command, especially on MacOS.
 
 ### Example
 ```
-delete $VARIABLE $ANOTHER_VARIABLE;
+delete "<PATH>";
 ```

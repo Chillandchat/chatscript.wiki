@@ -5,3 +5,10 @@ This is the call command, this command will call the function in argument 1 with
 ```
 call $FUNC_FUNCTION "<PARAMETER>" "<PARAMETER>"；
 ```
+
+### Simplified syntax
+We can also use a simplified syntax to call any functions. To call, we can now treat any function as a native command of chat-script. Or in other words, removing the ```call``` from the call command and having the arguments layered on top beyond the command interface. Here is an example of simplified syntax:
+
+```
+$FUNC_FUNCTION <PARAMETER> <PARAMETER>;
+```

@@ -13,6 +13,7 @@
 - [Create command](https://github.com/Chillandchat/cli/wiki/Create-command)
 - [Delay command](https://github.com/Chillandchat/cli/wiki/Delay-command)
 - [Delete command](https://github.com/Chillandchat/cli/wiki/Delete-command)
+- [Disable command](https://github.com/Chillandchat/cli/wiki/Disable-command)
 - [Enable command](https://github.com/Chillandchat/cli/wiki/Enable-command)
 - [Exit command](https://github.com/Chillandchat/cli/wiki/Exit-command)
 - [Export command](https://github.com/Chillandchat/cli/wiki/Export-command)

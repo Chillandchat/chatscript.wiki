@@ -30,6 +30,7 @@
 - [Read command](https://github.com/Chillandchat/cli/wiki/Read-command)
 - [Remove command](https://github.com/Chillandchat/cli/wiki/Remove-command)
 - [Repeat command](https://github.com/Chillandchat/cli/wiki/Repeat-command)
+- [Shell command](https://github.com/Chillandchat/cli/wiki/Shell-command)
 - [Write command](https://github.com/Chillandchat/cli/wiki/Write-command)
 - [Calculate command](https://github.com/Chillandchat/cli/wiki/Calculate-command)
 - [Sin cos and tan commands](https://github.com/Chillandchat/cli/wiki/Sin-cos-and-tan-commands)

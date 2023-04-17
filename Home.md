@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to the Chill&chat CLI documentation, this documentation will have information about the different functions in the CLI. Examples will be provided on every documentation page for your convenience. You may use the content below to navigate the documentation. After every major release the documentation will be updated to the latest version.
+Welcome to the Chill&chat chatscript documentation, this documentation will have information about the different functions in the scripting langauage. Examples will be provided on every documentation page for your convenience. You may use the content below to navigate the documentation. After every major release the documentation will be updated to the latest version.
 
 ### Contents
 
@@ -52,7 +52,7 @@ To read this documentation comfortably, we expect you to know how to read Englis
 
 ### Using the documentation
 
-This documentation can be used to get all the CLI information to be used in your programs. Every command will have an example in Javascript. You are welcome to Copy/paste it into your own code!
+This documentation can be used to get all the language information to be used in your programs. Every command will have an example in Javascript. You are welcome to Copy/paste it into your own code!
 
 ### Contribution
 

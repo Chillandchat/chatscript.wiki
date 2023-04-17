@@ -7,12 +7,12 @@ To get started, please create a file with the extension: ```.chat```. This will 
 
 Next, to compile the code simply run the following command below:
 ```sh
-./cli compile ./<YOUR_FILE_NAME>.chat
+chatscript compile ./<YOUR_FILE_NAME>.chat
 ```
 
 once it has compiled successfully it should out put a file with the name: ```<YOUR_FILE_NAME>.out.chat```. If so, please run the command below to execute it:
 ```sh
-./cli run ./<YOUR_FILE_NAME>.out.chat
+chatscript run ./<YOUR_FILE_NAME>.out.chat
 ```
 
 ### Command structure

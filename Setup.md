@@ -1,6 +1,6 @@
 ### Installation
 
-The Chill&chat CLI is a programming language designed to communicate to the Chill&chat server with bots. To begin, please make sure you have the Chill&chat CLI build by downloading it here: https://github.com/Chillandchat/cli/releases
+The Chill&chat chatscript is a programming language designed to communicate to the Chill&chat server with bots. To begin, please make sure you have the Chill&chat chatscript build by downloading it here: https://github.com/Chillandchat/chatscript/releases
 
 ### Getting started
 To get started, please create a file with the extension: ```.chat```. This will indicate that this is a cli compilable file.
@@ -25,6 +25,6 @@ All chat script lines are simply a command, just like a terminal(But with some c
 Also, note that spaces will not affect the code unless they are between arguments and commands.
 
 ### 🚨IMPORTANT NOTICE 🚨
-Please only use the new CLI versions from the tag: ```8bf2787``` onwards, as the other version prior to this tag is **DEPRECATED** and no longer usable!
+Please only use the new chatscript versions from the tag: ```8bf2787``` onwards, as the other version prior to this tag is **DEPRECATED** and no longer usable!
 
 Now you are ready to code your bot!!

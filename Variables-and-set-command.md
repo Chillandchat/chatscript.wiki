@@ -1,5 +1,5 @@
 ### Description
-Variables are an important building block in any programming language, in the Chill&chat CLI you can declare or modify one using the ```set``` command, or the reduced syntax. Here is an example below.
+Variables are an important building block in any programming language, in chatscript you can declare or modify one using the ```set``` command, or the reduced syntax. Here is an example below.
 
 ### Example
 Set command:
